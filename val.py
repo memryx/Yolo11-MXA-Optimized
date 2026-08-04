@@ -33,4 +33,5 @@ else:
     metrics = model.val(
         imgsz=args.resolution,
         data=data,
+        rect=False,  # mirrors the MXA branch: Model.val() defaults to rect=True, unlike default.yaml
     )
