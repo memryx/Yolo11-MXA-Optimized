@@ -33,4 +33,5 @@ else:
     metrics = model.val(
         imgsz=args.resolution,
         data=data,
+        device="cpu" if args.device == "cpu" else "0",
     )
